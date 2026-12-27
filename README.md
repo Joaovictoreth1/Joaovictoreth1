@@ -20,6 +20,7 @@ Busco uma oportunidade júnior em desenvolvimento, redes ou infraestrutura. Tamb
 | [TaskFlow Backend API](https://github.com/Joaovictoreth1/taskflow-backend-api) | API de projetos e tarefas com autenticação, PostgreSQL e ambiente local em Docker. |
 | [Payment Orchestrator](https://github.com/Joaovictoreth1/payment-orchestrator) | Sandbox de pagamentos que demonstra idempotência e integração de um fluxo de pagamentos, sem transações reais. |
 | [Coworking](https://github.com/Joaovictoreth1/Coworking-) · [demo](https://joaovictoreth1.github.io/Coworking-/) | Catálogo de espaços e fluxo de reservas; a demo pública é uma versão estática do catálogo. |
+| [CicloTech](https://github.com/Joaovictoreth1/Ciclotech) | Demonstração de logística reversa com manifesto fictício, consulta no navegador e indicadores ESG ilustrativos. |
 | [Free-lance](https://github.com/Joaovictoreth1/Free-lance) | Site para apresentar serviços de infraestrutura e segurança eletrônica, com planejador de orçamento executado localmente no navegador. |
 | [Senior Bank — hackathon](https://github.com/Joaovictoreth1/Hackathon-sandbox-dupla4) · [demo](https://joaovictoreth1.github.io/Hackathon-sandbox-dupla4/) | Protótipo em equipe para explorar fluxos bancários em web e mobile. |
 
