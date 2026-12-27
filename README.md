@@ -31,6 +31,7 @@ Busco uma oportunidade júnior em desenvolvimento, redes ou infraestrutura. Tamb
 - **Redes:** no Projeto Cisco Redes, abra o simulador e faça um laboratório de roteamento estático. O objetivo é observar a diferença entre configurar uma rota e confirmar a comunicação de ida e volta.
 - **Backend:** no TaskFlow, siga o README para subir a API localmente, consultar o OpenAPI e rodar a suíte Python. Use dados de exemplo.
 - **Suporte:** no Helpdesk TI, percorra o caso simulado e escreva uma passagem N1 → N2 separando evidências, impacto conhecido e próximos passos.
+- **Frontend:** no Free-lance, abra um exemplo do planejador, altere a posição de um item e compare a impressão detalhada com o resumo por quantidade.
 
 ### Dados de demonstração
 
