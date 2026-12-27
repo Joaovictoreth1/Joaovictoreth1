@@ -31,6 +31,12 @@ Busco uma oportunidade júnior em desenvolvimento, redes ou infraestrutura. Tamb
 - **Backend:** no TaskFlow, siga o README para subir a API localmente, consultar o OpenAPI e rodar a suíte Python. Use dados de exemplo.
 - **Suporte:** no Helpdesk TI, percorra o caso simulado e escreva uma passagem N1 → N2 separando evidências, impacto conhecido e próximos passos.
 
+### Dados de demonstração
+
+O Payment Orchestrator usa um sandbox, o Projeto Cisco Redes simula o
+tráfego e os chamados do Helpdesk TI são fictícios. Não insira dados de
+clientes, credenciais ou informações de pagamento ao testar esses projetos.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-68847733b) · [E-mail profissional](mailto:Joaovictor.business2005@gmail.com)
