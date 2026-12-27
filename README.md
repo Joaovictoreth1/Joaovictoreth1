@@ -25,6 +25,12 @@ Busco uma oportunidade júnior em desenvolvimento, redes ou infraestrutura. Tamb
 
 **Complemento de infraestrutura:** [Helpdesk TI](https://github.com/Joaovictoreth1/helpdesk-ti) reúne procedimentos de triagem e monitoramento; ainda não é uma aplicação executável.
 
+### Por onde começar
+
+- **Redes:** no Projeto Cisco Redes, abra o simulador e faça um laboratório de roteamento estático. O objetivo é observar a diferença entre configurar uma rota e confirmar a comunicação de ida e volta.
+- **Backend:** no TaskFlow, siga o README para subir a API localmente, consultar o OpenAPI e rodar a suíte Python. Use dados de exemplo.
+- **Suporte:** no Helpdesk TI, percorra o caso simulado e escreva uma passagem N1 → N2 separando evidências, impacto conhecido e próximos passos.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-victor-68847733b) · [E-mail profissional](mailto:Joaovictor.business2005@gmail.com)
