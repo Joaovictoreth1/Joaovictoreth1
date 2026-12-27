@@ -33,6 +33,8 @@ Busco uma oportunidade júnior em desenvolvimento, redes ou infraestrutura. Tamb
 - **Suporte:** no Helpdesk TI, percorra o caso simulado e escreva uma passagem N1 → N2 separando evidências, impacto conhecido e próximos passos.
 - **Frontend:** no Free-lance, abra um exemplo do planejador, altere a posição de um item e compare a impressão detalhada com o resumo por quantidade.
 
+- **Qualidade:** no Coworking, compare a suíte Laravel em SQLite com a execução em MySQL, que também exercita a concorrência de reservas.
+
 ### Dados de demonstração
 
 O Payment Orchestrator usa um sandbox, o Projeto Cisco Redes simula o
